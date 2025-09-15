@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Upload Sales Data</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>📊 Upload Your Sales Data (CSV)</h2>
+    <form action="/upload_sales" method="POST" enctype="multipart/form-data">
+      <input type="file" name="file" accept=".csv" required>
+      <button type="submit">Upload & Analyze</button>
+    </form>
+    <br>
+    <a href="/" class="btn">⬅ Back to Home</a>
+  </div>
+</body>
+</html>

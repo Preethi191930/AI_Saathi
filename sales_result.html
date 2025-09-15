@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sales Insights</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>📊 Sales Insights</h2>
+    <p><b>Total Sales:</b> {{ summary.total_sales }}</p>
+    <p><b>Average Sales:</b> {{ summary.avg_sales }}</p>
+    <p><b>Top Product:</b> {{ summary.top_product }}</p>
+    <p><b>Top Region:</b> {{ summary.top_region }}</p>
+
+    <h3>🔍 Data Preview</h3>
+    <div>{{ preview|safe }}</div>
+
+    <br>
+    <a href="/" class="btn">⬅ Back to Home</a>
+  </div>
+</body>
+</html>

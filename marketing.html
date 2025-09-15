@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Marketing Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>✨ AI Marketing Assistant</h2>
+    <form method="POST" action="/generate">
+      <input type="text" name="product" placeholder="Enter product/service" required>
+      <select name="language">
+        <option>English</option>
+        <option>Hindi</option>
+        <option>Tamil</option>
+      </select>
+      <button type="submit">Generate</button>
+    </form>
+    <br>
+    <a href="/" class="btn">⬅ Back</a>
+  </div>
+</body>
+</html>
+
+

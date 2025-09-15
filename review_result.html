@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Review Result</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>Review Analysis Result</h2>
+    <p>{{ result|safe }}</p>
+    <br>
+    <a href="/" class="btn">⬅ Back</a>
+  </div>
+</body>
+</html>

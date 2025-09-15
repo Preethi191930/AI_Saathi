@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Marketing Result</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    .chat-box {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .chat-log {
+      border: 1px solid #ddd;
+      padding: 10px;
+      height: 200px;
+      overflow-y: auto;
+      margin-bottom: 10px;
+    }
+    .user { color: blue; font-weight: bold; }
+    .bot { color: green; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>✨ Your AI-Generated Marketing Content</h1>
+    <div class="chat-box">
+      <div class="chat-log" id="chatLog">
+        <p class="bot">🤖 AI: {{ result }}</p>
+      </div>
+      <input type="text" id="userInput" placeholder="Ask AI something..." style="width:70%">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+    <br>
+    <a href="/" class="btn">⬅ Back to Home</a>
+  </div>
+
+  <script>
+    function sendMessage() {
+      let input = document.getElementById("userInput").value;
+      if (input.trim() === "") return;
+
+      let log = document.getElementById("chatLog");
+      log.innerHTML += `<p class="user">🧑 You: ${input}</p>`;
+      log.innerHTML += `<p class="bot">🤖 AI: I'm just a demo now, but I’ll answer about "${input}" soon!</p>`;
+      document.getElementById("userInput").value = "";
+      log.scrollTop = log.scrollHeight;
+    }
+  </script>
+</body>
+</html>

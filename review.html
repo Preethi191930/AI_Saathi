@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Review Analyzer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🌍 Multilingual Review Analyzer</h2>
+    <form method="POST" action="/analyze_review">
+      <textarea name="review" placeholder="Enter your review" required></textarea>
+      <select name="language">
+        <option>English</option>
+        <option>Hindi</option>
+        <option>Tamil</option>
+      </select>
+      <button type="submit">Analyze</button>
+    </form>
+    <br>
+    <a href="/" class="btn">⬅ Back</a>
+  </div>
+</body>
+</html>
+
+
